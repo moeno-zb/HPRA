@@ -1,0 +1,10 @@
+{
+  "encoder/depth_encoder/depth_Resnet18.pt": "a17e11ec7bd3def7fcaac5474b163f204dccbaff55f5954e7757a72191c7bfe3",
+  "encoder/CSI_encoder/protocol3_random_1.pkl": "f68a2a5a1fc6ded024c2843866aedf8a0df162a8d7569d479b20d9e59bd3b9f8",
+  "encoder/mmwave_encoder/mmwave_all_random_TD.pt": "2a5fa8ae261569b5b1751f7ef270f0182cf2bcb2830e80d1fbd9fe681c9ffaf9",
+  "encoder/RGB_encoder/RGB_Resnet18.pt": "2533f593028d16249d605918695822dda7c103fc124f8966e942d239d7f9d78d",
+  "encoder/lidar_encoder/lidar_all_random.pt": "0d469e7eb16de4c471ef2d7befd63cddbda584f35670528d145aa9808c879ce5",
+  "weights/base_seed3407.pth": "0e40133d79f9d3a960d712ab6e80a4097a97c4e2f31b63a072cff9ae5e630820",
+  "weights/base_seed3408.pth": "fd18c8e8593f327e68d56f55e50193983179bcc4902ef12b56db4536299591cc",
+  "weights/base_seed3409.pth": "346cc48adb18c00dd6e990494e567713fc406d23aca0d7abb4f3cde4a80abb59"
+}
